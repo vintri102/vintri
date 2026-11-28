@@ -2418,3 +2418,282 @@ main,
  .footer .footer-top{grid-template-columns:1fr;gap:34px}
 }
 .fc-line,.fc-line span{font-size:.9rem}
+/* GOOGLE BUSINESS PROFILE ICON */
+
+.social a.google-profile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.social a.google-profile .google-g {
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1;
+
+    background: conic-gradient(
+        from -45deg,
+        #4285F4 0deg 90deg,
+        #34A853 90deg 180deg,
+        #FBBC05 180deg 270deg,
+        #EA4335 270deg 360deg
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    transition: transform 0.3s ease;
+}
+
+.social a.google-profile:hover .google-g {
+    transform: scale(1.2);
+}
+
+/* =========================================
+   VINTRI GOOGLE BUSINESS PROFILE BADGE
+========================================= */
+
+.google-center-badge {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+
+    padding: 9px 16px;
+    border: 1px solid rgba(52, 168, 83, 0.25);
+    border-radius: 50px;
+
+    background: rgba(255, 255, 255, 0.045);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+    z-index: 5;
+}
+
+.google-center-badge:hover {
+    border-color: rgba(52, 168, 83, 0.65);
+    background: rgba(52, 168, 83, 0.09);
+    box-shadow: 0 0 22px rgba(52, 168, 83, 0.12);
+}
+
+.google-badge-icon {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1;
+
+    background: conic-gradient(
+        from -45deg,
+        #4285F4 0deg 90deg,
+        #34A853 90deg 180deg,
+        #FBBC05 180deg 270deg,
+        #EA4335 270deg 360deg
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.google-badge-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.google-badge-text strong {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.google-badge-text small {
+    font-size: 9px;
+    opacity: 0.65;
+}
+
+.google-badge-arrow {
+    font-size: 15px;
+    opacity: 0.7;
+    transition: transform 0.3s ease;
+}
+
+.google-center-badge:hover .google-badge-arrow {
+    transform: translate(2px, -2px);
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .google-center-badge {
+        gap: 7px;
+        padding: 8px 11px;
+    }
+
+    .google-badge-text strong {
+        font-size: 10px;
+    }
+
+    .google-badge-text small {
+        font-size: 8px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .google-center-badge {
+        position: static;
+        transform: none;
+        margin-left: auto;
+        margin-right: 12px;
+        padding: 7px 10px;
+        gap: 6px;
+    }
+
+    .google-badge-icon {
+        font-size: 20px;
+    }
+
+    .google-badge-text strong {
+        font-size: 9px;
+    }
+
+    .google-badge-text small {
+        display: none;
+    }
+
+    .google-badge-arrow {
+        font-size: 12px;
+    }
+
+    .hm-inner {
+        display: flex;
+        align-items: center;
+    }
+}
+
+/* VERY SMALL MOBILE */
+@media (max-width: 360px) {
+    .google-center-badge {
+        padding: 6px 8px;
+        margin-right: 7px;
+        gap: 5px;
+    }
+
+    .google-badge-text strong {
+        font-size: 8px;
+    }
+
+    .google-badge-icon {
+        font-size: 18px;
+    }
+}
+
+/* VINTRI GOOGLE PROFILE BADGE */
+
+.hm-inner {
+    position: relative;
+}
+
+.google-center-badge {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 9px 15px;
+    border: 1px solid rgba(52, 168, 83, 0.3);
+    border-radius: 50px;
+
+    background: rgba(255, 255, 255, 0.05);
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.google-badge-icon {
+    font-size: 23px;
+    font-weight: 800;
+    font-family: Arial, sans-serif;
+    background: conic-gradient(
+        #4285F4, #34A853, #FBBC05, #EA4335, #4285F4
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.google-badge-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.google-badge-text strong {
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.google-badge-text small {
+    font-size: 8px;
+    opacity: 0.65;
+}
+
+.google-badge-arrow {
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .google-center-badge {
+        position: static;
+        transform: none;
+        margin-left: auto;
+        margin-right: 10px;
+        padding: 7px 9px;
+        gap: 5px;
+    }
+
+    .google-badge-icon {
+        font-size: 19px;
+    }
+
+    .google-badge-text strong {
+        font-size: 8px;
+    }
+
+    .google-badge-text small {
+        display: none;
+    }
+
+    .google-badge-arrow {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 360px) {
+    .google-center-badge {
+        margin-right: 6px;
+        padding: 6px 7px;
+    }
+
+    .google-badge-text strong {
+        font-size: 7px;
+    }
+}
